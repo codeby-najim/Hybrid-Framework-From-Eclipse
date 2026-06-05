@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-05T15:42:41 IST" name="Default suite" finished-at="2026-06-05T15:43:36 IST" duration-ms="54791">
+    <groups>
+    </groups>
+    <test started-at="2026-06-05T15:42:41 IST" name="Default test" finished-at="2026-06-05T15:43:36 IST" duration-ms="54791">
+      <class name="com.qa.tests.AshleyHomePageTest">
+        <test-method is-config="true" signature="loadConfig()[pri:0, instance:com.qa.tests.AshleyHomePageTest@36ebc363]" started-at="2026-06-05T15:42:41 IST" name="loadConfig" finished-at="2026-06-05T15:42:42 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadConfig -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.qa.tests.AshleyHomePageTest@36ebc363]" started-at="2026-06-05T15:42:42 IST" name="setUp" finished-at="2026-06-05T15:43:11 IST" duration-ms="29139" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="homePageTitleAndSearchTest()[pri:0, instance:com.qa.tests.AshleyHomePageTest@36ebc363]" started-at="2026-06-05T15:43:11 IST" name="homePageTitleAndSearchTest" description="Open Ashley home page, accept cookies, verify title and perform a search" finished-at="2026-06-05T15:43:36 IST" duration-ms="25033" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- homePageTitleAndSearchTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.AshleyHomePageTest@36ebc363]" started-at="2026-06-05T15:43:36 IST" name="tearDown" finished-at="2026-06-05T15:43:36 IST" duration-ms="549" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qa.tests.AshleyHomePageTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
